@@ -1,0 +1,65 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2865
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html>\
+<head>\
+  <title>Kosmos Voice Studio</title>\
+  <style>\
+    body \{\
+      font-family: 'Georgia', serif;\
+      background-color: #f8f9fa;\
+      margin: 40px;\
+    \}\
+    h1 \{\
+      color: #444;\
+    \}\
+    textarea \{\
+      width: 100%;\
+      height: 200px;\
+      font-size: 16px;\
+    \}\
+    select, input[type="submit"] \{\
+      font-size: 16px;\
+      padding: 6px;\
+    \}\
+    label \{\
+      margin-top: 10px;\
+      display: block;\
+    \}\
+  </style>\
+</head>\
+<body>\
+  <h1>Kosmos Voice Studio</h1>\
+  <form method="post">\
+    <label>API Key:</label>\
+    <input type="text" name="api_key" required>\
+\
+    <label>Choose Voice:</label>\
+    <select name="voice">\
+      <option value="echo">Echo</option>\
+      <option value="shimmer">Shimmer</option>\
+      <option value="alloy">Alloy</option>\
+      <option value="nova">Nova</option>\
+      <option value="onyx">Onyx</option>\
+    </select>\
+\
+    <label>Choose Tone Preset:</label>\
+    <select name="preset">\
+      \{% for preset in presets %\}\
+      <option value="\{\{ preset \}\}">\{\{ preset \}\}</option>\
+      \{% endfor %\}\
+    </select>\
+\
+    <label>Your Kosmos Text:</label>\
+    <textarea name="text" required></textarea>\
+\
+    <br><br>\
+    <input type="submit" value="Generate Kosmos Voice">\
+  </form>\
+</body>\
+</html>}
